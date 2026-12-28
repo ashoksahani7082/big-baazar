@@ -35,10 +35,15 @@ h1 span{color:#087eae}
 .download svg{width:20px;height:20px}
 .file-note{margin:10px 0 0;color:#68879a;font-size:10px}
 .market{margin-top:16px;padding:17px;border:1px solid rgba(255,255,255,.82);border-radius:19px;background:linear-gradient(145deg,rgba(255,255,255,.76),rgba(228,246,255,.6));box-shadow:0 15px 42px rgba(40,132,174,.13);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);text-align:left}
-.market h2{margin:0 0 12px;color:#126b96;font-size:13px;font-weight:850;letter-spacing:1.1px;text-transform:uppercase}
-.info-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 10px;border-bottom:1px solid rgba(65,145,182,.14);color:#173f59;font-size:13px;font-weight:700}
-.info-row:last-child{border-bottom:0}
-.info-row strong{color:#087eae;text-align:right}
+.market-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}
+.market h2{margin:0;color:#126b96;font-size:13px;font-weight:850;letter-spacing:1.1px;text-transform:uppercase}
+.timezone{flex:0 0 auto;padding:6px 8px;border:1px solid rgba(47,157,207,.22);border-radius:30px;color:#176b95;background:rgba(89,190,231,.1);font-size:9px;font-weight:800}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{padding:9px 10px;color:#4e748b;background:rgba(77,177,220,.1);font-size:9px;letter-spacing:1px;text-align:left;text-transform:uppercase}
+th:first-child{border-radius:8px 0 0 8px}th:last-child{text-align:right;border-radius:0 8px 8px 0}
+td{padding:10px;border-bottom:1px solid rgba(65,145,182,.14);color:#173f59;font-size:20px;font-weight:800}
+tbody tr:last-child td{border-bottom:0}
+td:last-child{text-align:right;color:#087eae;font-size:23px;font-weight:900;font-variant-numeric:tabular-nums}
 .market-note{margin:10px 1px 0;color:#66869a;font-size:11px;line-height:1.5}
 footer{margin-top:17px;text-align:center;color:#64849a;font-size:10px;letter-spacing:.4px}
 @media(max-width:390px){body{padding:17px 11px 24px}.card{padding:25px 17px 21px}.logo-ring{width:130px;height:130px}.logo-inner span{font-size:59px}.market{padding:13px}}
@@ -60,12 +65,18 @@ footer{margin-top:17px;text-align:center;color:#64849a;font-size:10px;letter-spa
     </a>
     <p class="file-note">Android application package · Direct download</p>
   </section>
-  <section class="market" aria-labelledby="app-info-title">
-    <h2 id="app-info-title">App Information</h2>
-    <div class="info-row"><span>Application</span><strong>Big Baazar</strong></div>
-    <div class="info-row"><span>Platform</span><strong>Android</strong></div>
-    <div class="info-row"><span>File format</span><strong>APK</strong></div>
-    <p class="market-note">Download the app using the button above. Install only if you trust the APK source.</p>
+  <section class="market" aria-labelledby="market-title">
+    <div class="market-head"><h2 id="market-title">Daily Market Schedule</h2><span class="timezone">IST · UTC+5:30</span></div>
+    <table>
+      <thead><tr><th scope="col">Market Name</th><th scope="col" style="text-align:right">Time</th></tr></thead>
+      <tbody>
+        <tr><td>गली</td><td>11:35</td></tr>
+        <tr><td>दिसावर</td><td>4:00</td></tr>
+        <tr><td>गाज़ियाबाद</td><td>9:30</td></tr>
+        <tr><td>फरीदाबाद</td><td>5:50</td></tr>
+      </tbody>
+    </table>
+    <p class="market-note">Market timings are displayed in IST.</p>
   </section>
   <footer>© <span id="year"></span> Big Baazar · Android App</footer>
 </main>
